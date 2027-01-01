@@ -1,75 +1,168 @@
+# SHANTO360 | BEYOND THE CODE
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/>
-
-
- I'm a 😍😍 JavaScript Lover 😍😍!
-- 🔭 I’m currently working at ......!
-- :hearts: I enjoy programming and sharing knowledge <br/>
-- :computer: Most used line of code `console.log("hello world")` <br/>
-- 🤔 I’m looking for people who can help me with Outstanding Video ideas and executions<br/>
-- :e-mail: How to reach me: info.mehedihasanshanto@gmail.com<br/>
-- 🌱 I’m working with Angular, Nest.js 
-- 🥅 2023 Goals: Microservice, Cloud computing, Software architechture
-- ⚡ Fun fact: I love to Explore the world 
-
-
-
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+is+Mehedi+Hasan+Shanto;I'm+17+years+old;I+from+Dhaka,Bangladesh;I+study+systems+development+at+Google;Be+Welcome!+:%29)](https://git.io/typing-svg)
-
-
-
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=shanto360&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Matheus Maia Alvarez github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanto360&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
-</div>
-
-### Skills:
-<div style="display: inline_block"><br>
-  
-  
- <img align="center" alt="Hasan-Rifat-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-<img align="center" alt="Hasan-Rifat-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Hasan-Rifat-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Hasan-Rifat-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  
-  <img align="center" alt="Hasan-Rifat-React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
-  <img align="center" alt="Hasan-Rifat-React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg">
-  <img align="center" alt="Hasan-Rifat-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Hasan-Rifat-React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
- 
-  
-  
-  <img align="right" alt="Shanto-pic" height="150" margin-top="-5%" style="border-radius:50px;" src="https://camo.githubusercontent.com/683e2187241c641430216c864ce93fc5a0e0dfb232c5a01d1c54b54d63aa8cb2/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f313136323037372f73637265656e73686f74732f333834383931342f70726f6772616d6d65722e676966?width=676&height=676">
-</div>
-  
-  ##
-  
-  ### Social account:
- 
-<div> 
-  <a href="https://www.facebook.com/profile.shanto/" target="_blank"><img src="https://img.shields.io/badge/-Facebook-1877f2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank"></a>
-<a href="https://twitter.com/Shanto_360" target="_blank"><img src="https://img.shields.io/badge/-Twitter-1da1f2?style=for-the-badge&logo=twitter&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/mehedihasanshanto/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-<a href="https://discord.com/users/1012264138409513040" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
-<a href = "mailto:info.mehedihasanshanto@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- 
-  ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
-  
-
-<!-- -
-shanto360 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-- -->
-
-
-
- 
 <div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{shanto360}/count.svg" /></p> 
-<br></div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=SHANTO360&fontSize=65&fontColor=43D9C5&stroke=43D9C5&animation=fadeIn&desc=THINK.%20CODE.%20CREATE.%20REPEAT.&descSize=16&descAlignY=72&color=0:080D16,100:101D2B" width="100%" />
+
+### `JavaScript Developer` · `Software Enthusiast` · `Creative Builder`
+
+*Turning ideas into digital experiences.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-shanto360-111827?style=for-the-badge&logo=github)](https://github.com/shanto360)
+[![Website](https://img.shields.io/badge/Website-Visit-111827?style=for-the-badge&logo=googlechrome)](https://www.mhshanto.com)
+[![Email](https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail)](mailto:info.mehedihasanshanto@gmail.com)
+
+</div>
+
+---
+
+## `01` / SYSTEM PROFILE
+
+```js
+const shanto = {
+    name: "Mehedi Hasan Shanto",
+    username: "shanto360",
+    role: "JavaScript Developer",
+    interests: [
+        "Programming",
+        "Web Development",
+        "Software Architecture"
+    ],
+    currentlyWorkingWith: [
+        "Angular",
+        "NestJS"
+    ],
+    motto: "Build something extraordinary."
+};
+```
+
+- I enjoy programming and sharing knowledge.
+- I love exploring new technologies.
+- I enjoy turning creative ideas into real projects.
+- Always interested in learning and building something new.
+
+---
+
+## `02` / TECH STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,nodejs,nestjs,mongodb,express,git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## `03` / DEVELOPMENT TERMINAL
+
+```bash
+$ whoami
+shanto360
+
+$ current-focus
+JavaScript | Angular | NestJS
+
+$ mission
+Learn. Build. Improve.
+
+$ status
+Always exploring new possibilities...
+```
+
+---
+
+## `04` / PROJECT LAB
+
+**Selected repositories from my development lab.**
+
+<table>
+<tr>
+<td width="50%">
+<h3>01. Responsive Mini Portfolio</h3>
+<p>HTML-based portfolio project.</p>
+<a href="https://github.com/shanto360/Responsive-Mini-Portfolio">Explore Repository →</a>
+</td>
+<td width="50%">
+<h3>02. Navigation Menu</h3>
+<p>CSS navigation interface project.</p>
+<a href="https://github.com/shanto360/Navigation_Menu_Bar---1">Explore Repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>03. Clock Project</h3>
+<p>Clock interface built with CSS.</p>
+<a href="https://github.com/shanto360/clock-1">Explore Repository →</a>
+</td>
+<td width="50%">
+<h3>04. Cricket Match Animation</h3>
+<p>HTML-based animation project.</p>
+<a href="https://github.com/shanto360/Cricket-match-animation">Explore Repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>05. Leaderboard CSS</h3>
+<p>CSS-based leaderboard project.</p>
+<a href="https://github.com/shanto360/leader-board-css3">Explore Repository →</a>
+</td>
+<td width="50%">
+<h3>06. Simple Portfolio</h3>
+<p>Portfolio website project.</p>
+<a href="https://github.com/shanto360/simple-protfolio">Explore Repository →</a>
+</td>
+</tr>
+</table>
+
+---
+
+## `05` / GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shanto360&show_icons=true&theme=transparent&hide_border=true&title_color=43D9C5&icon_color=43D9C5&text_color=C9D1D9" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanto360&layout=compact&theme=transparent&hide_border=true&title_color=43D9C5&text_color=C9D1D9" />
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=shanto360&theme=transparent&hide_border=true&ring=43D9C5&fire=43D9C5&currStreakLabel=43D9C5" />
+
+</div>
+
+---
+
+## `06` / CONTRIBUTION MATRIX
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shanto360&bg_color=080d16&color=43d9c5&line=43d9c5&point=ffffff&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## `07` / CONNECT WITH ME
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github)](https://github.com/shanto360)
+[![X](https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x)](https://x.com/Shanto_360)
+[![Website](https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=googlechrome)](https://www.mhshanto.com)
+[![Gmail](https://img.shields.io/badge/Gmail-111827?style=for-the-badge&logo=gmail)](mailto:info.mehedihasanshanto@gmail.com)
+
+**Have an interesting idea? Let's connect and build something amazing.**
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D16,100:43D9C5&height=100&section=footer" width="100%" />
+
+### `END OF TRANSMISSION`
+
+**SHANTO360 © 2027 | BEYOND THE CODE**
+
+*Think different. Write better code. Build the future.*
+
+</div>

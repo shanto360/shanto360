@@ -1,215 +1,136 @@
 
-<!-- =====================================================
-     SHANTO360
-     EDITORIAL PREMIUM / EMERALD EDITION
-     ===================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1110&height=12&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071B1A,50:0D3933,100:102B35&height=190&section=header&text=SHANTO360&fontSize=58&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%7C%20DIGITAL%20INNOVATION&descSize=13&descAlignY=68&animation=fadeIn" width="100%" />
 
 <br/>
 
-# SHANTO<span style="color:#43D9C5">360</span>
+### Building ideas into digital experiences.
 
-### SOFTWARE DEVELOPMENT · DIGITAL INNOVATION
-
-<br/>
-
-*Exploring technology. Engineering ideas. Creating experiences.*
-
-<br/><br/>
-
-<a href="https://github.com/shanto360">GITHUB</a>
-&nbsp;&nbsp; / &nbsp;&nbsp;
-<a href="mailto:mehedihasanshanto.360@gmail.com">CONTACT</a>
-
-<br/><br/>
-
-<sub>INDEPENDENT THINKING · CONTINUOUS LEARNING · CREATIVE ENGINEERING</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=43D9C5&height=2&section=header" width="75%" alt=""/>
-
-</div>
+**Mehedi Hasan Shanto** · Developer · Technology Enthusiast
 
 <br/>
 
-<div align="center">
-
-<sub>01 — PROFILE &nbsp;&nbsp; / &nbsp;&nbsp; 02 — TECHNOLOGY &nbsp;&nbsp; / &nbsp;&nbsp; 03 — WORKSPACE &nbsp;&nbsp; / &nbsp;&nbsp; 04 — CONNECT</sub>
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shanto360)
+[![Email](https://img.shields.io/badge/Email-0D3933?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehedihasanshanto.360@gmail.com)
 
 </div>
 
 ---
 
-## 01 / THE DEVELOPER
+## 01 — About Me
 
-### Mehedi Hasan Shanto
+I'm **Mehedi Hasan Shanto**, a developer interested in modern web technologies and software engineering.
 
-I'm a developer and technology enthusiast interested in modern software engineering, web technologies, and emerging digital solutions.
+I enjoy learning new technologies, exploring creative ideas, and building practical digital solutions.
 
-I enjoy learning how things work, exploring new technologies, and turning ideas into practical applications.
-
-**Currently exploring**
-
-Angular · NestJS · Modern Web Development · AI
-
-<br/>
-
-<sub>MY APPROACH</sub>
-
-**Curiosity drives exploration. Engineering turns ideas into reality.**
+- Currently exploring **Angular** and **NestJS**
+- Interested in **Web Development** and **AI**
+- Always learning. Always building.
 
 ---
 
-## 02 / TECHNOLOGY & EXPERTISE
+## 02 — Technology Stack
 
-A collection of technologies and tools I work with and explore.
-
-### 01 — LANGUAGES
+**Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML CSS JavaScript TypeScript"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts" />
 </p>
 
-### 02 — FRAMEWORKS & RUNTIME
+**Frontend & Backend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=angular,react,nodejs,nestjs,express&theme=dark" alt="Angular React Node.js NestJS Express"/>
+<img src="https://skillicons.dev/icons?i=angular,react,nodejs,nestjs,express" />
 </p>
 
-### 03 — DATABASE & TOOLS
+**Database & Developer Tools**
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode,postman&theme=dark" alt="MongoDB Git GitHub VS Code Postman"/>
+<img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode,postman" />
 </p>
-
-<br/>
-
-<sub>INTERESTS & EMERGING TECHNOLOGY</sub>
-
-Artificial Intelligence &nbsp; / &nbsp; Automation &nbsp; / &nbsp; Cloud Computing &nbsp; / &nbsp; Software Architecture
 
 ---
 
-## 03 / DEVELOPMENT WORKSPACE
+## 03 — What I'm Exploring
 
-A glimpse into my development mindset.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-```javascript
-const shanto360 = {
-    name: "Mehedi Hasan Shanto",
+**01 / Web Engineering**
 
-    identity: "Developer & Technology Enthusiast",
+Modern frontend and backend development, scalable applications, and better coding practices.
 
-    currentlyExploring: [
-        "Angular",
-        "NestJS",
-        "Modern Web Technologies"
-    ],
+</td>
+<td width="50%" valign="top">
 
-    interests: [
-        "Software Engineering",
-        "Artificial Intelligence",
-        "Automation",
-        "Digital Innovation"
-    ],
+**02 / Artificial Intelligence**
 
-    mindset: "Learn. Build. Improve."
-};
-```
+Exploring AI technologies and how they can make everyday digital experiences smarter.
 
-<br/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 / Automation**
+
+Interested in tools and workflows that simplify repetitive tasks.
+
+</td>
+<td width="50%" valign="top">
+
+**04 / Software Architecture**
+
+Learning how to organize, structure, and build maintainable applications.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 04 — Development Philosophy
 
 <div align="center">
 
-<sub>DEVELOPMENT PRINCIPLE</sub>
+### THINK · BUILD · IMPROVE
 
-### Build with purpose. Improve with every iteration.
+*Good software starts with curiosity and grows through consistency.*
 
 </div>
 
 ---
 
-## 04 / GITHUB CONTRIBUTIONS
+## 05 — Let's Connect
 
 <div align="center">
 
-<sub>CONSISTENCY IS PART OF THE PROCESS</sub>
+Have an idea, a question, or an interesting technology to discuss?
 
-<br/><br/>
-
-<a href="https://github.com/shanto360">
-
-<img src="https://ghchart.rshah.org/43D9C5/shanto360" width="100%" alt="GitHub contribution activity"/>
-
-</a>
-
-<br/>
-
-<a href="https://github.com/shanto360?tab=overview">
-VIEW CONTRIBUTION HISTORY →
-</a>
-
-</div>
-
----
-
-## 05 / BEYOND THE CODE
-
-Technology is constantly evolving. My goal is to keep learning, experiment with ideas, and develop a deeper understanding of the systems behind modern digital experiences.
-
-**Areas I want to explore further**
-
-- Advanced backend engineering
-- AI-powered software applications
-- Cloud infrastructure and deployment
-- Software architecture
-- Open-source development
-- Creative problem-solving
-
----
-
-## 06 / LET'S CONNECT
-
-<div align="center">
-
-### GOOD IDEAS START WITH A CONVERSATION.
-
-Interested in technology, software development, or exchanging ideas?
-
-Feel free to get in touch.
+**I'm always open to meaningful conversations.**
 
 <br/>
 
 <a href="mailto:mehedihasanshanto.360@gmail.com">
-
-<img src="https://img.shields.io/badge/GET_IN_TOUCH-43D9C5?style=for-the-badge&labelColor=0B1110&logo=gmail&logoColor=43D9C5" alt="Contact by email"/>
-
+<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-0D3933?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch"/>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/shanto360">GitHub Profile</a>
-
-<br/>
-
-mehedihasanshanto.360@gmail.com
+&nbsp; · &nbsp;
+<a href="mailto:mehedihasanshanto.360@gmail.com">Email Me</a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=43D9C5&height=2&section=header" width="75%" alt=""/>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071B1A,100:0D3933&height=2&section=footer" width="100%"/>
 
 **SHANTO360**
 
-*Engineering ideas into experiences.*
+<sub>Engineering ideas into experiences.</sub>
 
-<br/>
-
-<sub>© 2027 MEHEDI HASAN SHANTO · ALL RIGHTS RESERVED</sub>
+<sub>© 2027 Mehedi Hasan Shanto</sub>
 
 </div>

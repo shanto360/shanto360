@@ -10,8 +10,6 @@
 **Mehedi Hasan Shanto** · Developer · Technology Enthusiast
 
 <br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shanto360)
 [![Email](https://img.shields.io/badge/Email-0D3933?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehedihasanshanto.360@gmail.com)
 
 </div>

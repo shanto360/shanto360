@@ -1,4 +1,4 @@
-# SHANTO360 | BEYOND THE CODE
+# SHANTO | BEYOND THE CODE
 
 <div align="center">
 

@@ -9,11 +9,7 @@
 
 <p><strong>Mehedi Hasan Shanto</strong> · Developer · Technology Enthusiast</p>
 
-<br/>
 
-<a href="mailto:mehedihasanshanto.360@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D3933?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
 
 </div>
 
